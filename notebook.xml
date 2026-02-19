@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notebook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="notebook.xsd">
+
+    <offices>
+        <office code="SPB001">Санкт-Петербург</office>
+        <office code="MOS002">Москва</office>
+        <office code="KAZ003">Казань</office>
+    </offices>
+
+    <person id="P1001" office="SPB001">
+        <name>
+            <first>Дмитрий</first>
+            <surname>Колесников</surname>
+        </name>
+        <address>
+            <city>Санкт-Петербург</city>
+            <street>Пушкина</street>
+            <index>100010</index>
+        </address>
+        <phones>
+            <phone type="work">888-77-66</phone>
+            <phone type="home">917-23-45</phone>
+        </phones>
+    </person>
+
+    <person id="P1002" office="MOS002">
+        <name>
+            <first>Арина</first>
+            <surname>Дмитрова</surname>
+        </name>
+        <address>
+            <street>Арбат</street>
+            <index>123456</index>  
+            <city>Москва</city>
+        </address>
+        <phones>
+            <phone>020-11-22</phone>  
+        </phones>
+    </person>
+
+    <person id="P1003" office="KAZ003">
+        <name>
+            <first>Антон</first>
+            <surname>Йамахов</surname>
+        </name>
+        <address>
+            <city>Казань</city>
+            <street>Большая</street>
+            <index>150001</index>
+        </address>
+        <phones>
+            <phone type="work">333-11-22</phone>
+            <phone type="home">333-99-88</phone>
+            <phone type="work">333-55-66</phone>
+        </phones>
+    </person>
+
+</notebook>
